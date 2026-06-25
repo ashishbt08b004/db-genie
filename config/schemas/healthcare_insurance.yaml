@@ -1,0 +1,73 @@
+catalog: healthcare_insurance
+schema: analytics
+
+tables:
+  # ─── DIMENSION TABLES ───
+  members:
+    description: "Health plan members/enrollees with demographics and enrollment info"
+    rows: 50000
+
+  providers:
+    description: "Healthcare providers including physicians, facilities, and specialists"
+    rows: 8000
+
+  facilities:
+    description: "Hospitals, clinics, labs, and other healthcare facilities"
+    rows: 2000
+
+  plan_offerings:
+    description: "Available health insurance plan products with benefit structures"
+    rows: 50
+
+  icd10_reference:
+    description: "ICD-10 diagnosis code reference table"
+    rows: 500
+
+  cpt_reference:
+    description: "CPT/HCPCS procedure code reference table"
+    rows: 400
+
+  ndc_reference:
+    description: "National Drug Code reference for pharmacy claims"
+    rows: 300
+
+  # ─── FACT TABLES ───
+  enrollments:
+    description: "Member enrollment/eligibility periods by plan"
+    rows: 65000
+
+  medical_claims:
+    description: "Medical claim headers with billing and status info"
+    rows: 500000
+
+  claim_lines:
+    description: "Line-level detail for each medical claim (procedures, charges)"
+    rows: 1200000
+
+  pharmacy_claims:
+    description: "Prescription drug claims with NDC codes and costs"
+    rows: 300000
+
+  prior_authorizations:
+    description: "Prior authorization requests and decisions"
+    rows: 120000
+
+  appeals:
+    description: "Claim and authorization appeal records"
+    rows: 25000
+
+  premium_payments:
+    description: "Monthly premium billing and payment records"
+    rows: 400000
+
+  provider_network:
+    description: "Provider-to-network participation and contract terms"
+    rows: 15000
+
+  member_risk_scores:
+    description: "Monthly HCC risk adjustment scores per member"
+    rows: 200000
+
+  grievances:
+    description: "Member grievances and complaints tracking"
+    rows: 15000

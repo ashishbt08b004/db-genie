@@ -1,0 +1,34 @@
+# ─── Secrets / environment ───
+.env
+.env.*
+!.env.example
+
+# ─── Generated synthetic data (large; regenerate via data_generation/generate_all.py) ───
+data_generation/output/
+
+# ─── Playwright MCP snapshots (cache workspace host/Genie space IDs + screenshots) ───
+.playwright-mcp/
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ─── Virtual envs ───
+venv/
+.venv/
+env/
+ENV/
+
+# ─── OS / editor ───
+.DS_Store
+.idea/
+.vscode/
+*.swp
